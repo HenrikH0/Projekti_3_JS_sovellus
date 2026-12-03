@@ -11,8 +11,6 @@ Sovellus on tarkoitettu henkilöille, jotka haluavat pitää kodin tehtävät j�
 
 ### Suunnitellut toiminnot
 
-Listaa vähintään kolme sovellukseesi suunniteltua toimintoa:
-
 - Toiminto 1: Uuden tehtävän lisääminen
 - Toiminto 2: Tehtävän merkitseminen tehdyksi
 - Toiminto 3: Tehtävän poistaminen
@@ -21,10 +19,6 @@ Listaa vähintään kolme sovellukseesi suunniteltua toimintoa:
 
 
 ### Rautalankamalli / luonnos
-
-Lisää tähän kuva käsin piirtämästäsi tai digitaalisesti tehdystä sovelluksen luonnoksesta. Luonnoksessa tulee näkyä sovelluksen pääasiallinen näkymä ja tärkeimmät elementit.
-
-Esimerkki kuvan lisäämisestä:
 
 ![Rautalankamalli](img/rautalankamalli.png)
 
@@ -39,8 +33,6 @@ Kotityö TODO sovellus on verkkosovellus, jonka avulla käyttäjä voi hallita o
 
 
 ## Teknologiat
-
-Kuvaile, mitä teknologioita käytit ja mikä niiden rooli oli projektissasi.
 
 - HTML – sivun rakenne
 - CSS – ulkoasu ja asettelu
@@ -66,10 +58,6 @@ Kuvaile, mitä teknologioita käytit ja mikä niiden rooli oli projektissasi.
 
 ## Kuvakaappaukset
 
-Lisää tähän vähintään yksi kuvakaappaus toimivasta sovelluksestasi.
-
-Esimerkki kuvan lisäämisestä:
-
 ![Kuvakaappaus sovelluksesta](img/sovellus.png)
 
 ## Tunnetut virheet / puutteet
@@ -83,9 +71,8 @@ Esimerkki kuvan lisäämisestä:
 
 ## Oma arvio ja oppimisen reflektointi
 
-Pohdi työtäsi ja oppimisprosessiasi.
-
 Projekti onnistui hyvin ja kaikki suunnitellut ominaisuudet saatiin toteutettua. Suurin haaste oli jQueryn käyttäminen sekä localStoragen hyödyntäminen niin, että tehtävät säilyvät selaimessa myös sivun päivittämisen jälkeen.
+
 Oma arvio projektista: **8/10 pistettä**
 
 ## Lähteet ja kiitokset
