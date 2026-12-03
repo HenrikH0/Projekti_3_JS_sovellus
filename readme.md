@@ -30,14 +30,9 @@ Esimerkki kuvan lisäämisestä:
 
 ## Verkkolinkit
 
-<<<<<<< HEAD
 - **Julkaistu sovellus:** [Lisää tähän GitHub Pages -osoite](https://henrikh0.github.io/Projekti_3_JS_sovellus/)
 - **GitHub-repositorio:** [Lisää tähän repositorion osoite](https://github.com/HenrikH0/Projekti_3_JS_sovellus)
 - **Projektin videoesittely:** [Lisää tähän videon osoite](https://example.com/)
-=======
-- **Julkaistu sovellus:** [Lisää tähän GitHub Pages -osoite](https://yourusername.github.io/your-repository/)
-- **GitHub-repositorio:** [Lisää tähän repositorion osoite](https://github.com/HenrikH0/Projekti_3_JS_sovellus)
->>>>>>> 3e4cde73d87e9d51c0d8cc8acdc4810df17d3bf6
 
 ## Tietoja sovelluksesta
 
