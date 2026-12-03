@@ -26,8 +26,7 @@ Sovellus on tarkoitettu henkilöille, jotka haluavat pitää kodin tehtävät j�
 
 - **Julkaistu sovellus:** [Lisää tähän GitHub Pages -osoite](https://henrikh0.github.io/Projekti_3_JS_sovellus/)
 - **GitHub-repositorio:** [Lisää tähän repositorion osoite](https://github.com/HenrikH0/Projekti_3_JS_sovellus)
-- **Netlifly** Linkki sivuun
-(https://todo-kotityo-project3.netlify.app/)
+- **Netlifly:** [Linkki sivuun](https://todo-kotityo-project3.netlify.app/)
 
 ## Tietoja sovelluksesta
 
