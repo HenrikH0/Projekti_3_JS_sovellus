@@ -6,15 +6,19 @@
 
 ### Projektin idea
 
-Kuvaile lyhyesti, mitä sovelluksesi tekee ja kenelle se on tarkoitettu.
+Kotityö TODO -sovellus on yksinkertainen verkkosovellus, jonka avulla käyttäjä voi lisätä ja seurata omia kotitöitään. 
+Sovellus on tarkoitettu henkilöille, jotka haluavat pitää kodin tehtävät järjestyksessä ja seurata, mitkä tehtävät ovat vielä tekemättä ja olemme käyttäny JQuerry toimintoa TODO sovelluksen tekemisessä.
 
 ### Suunnitellut toiminnot
 
 Listaa vähintään kolme sovellukseesi suunniteltua toimintoa:
 
-- Toiminto 1
-- Toiminto 2
-- Toiminto 3
+- Toiminto 1: Uuden tehtävän lisääminen
+- Toiminto 2: Tehtävän merkitseminen tehdyksi
+- Toiminto 3: Tehtävän poistaminen
+- Toiminto 4: Tehtävien tallentaminen localStorageen
+- Toiminto 5: Tehtävien suodattaminen
+
 
 ### Rautalankamalli / luonnos
 
@@ -22,7 +26,7 @@ Lisää tähän kuva käsin piirtämästäsi tai digitaalisesti tehdystä sovell
 
 Esimerkki kuvan lisäämisestä:
 
-![Rautalankamalli](img/wireframe.png)
+![Rautalankamalli](img/rautalankamalli.png)
 
 ## Verkkolinkit
 
