@@ -30,9 +30,14 @@ Esimerkki kuvan lisäämisestä:
 
 ## Verkkolinkit
 
+<<<<<<< HEAD
 - **Julkaistu sovellus:** [Lisää tähän GitHub Pages -osoite](https://henrikh0.github.io/Projekti_3_JS_sovellus/)
 - **GitHub-repositorio:** [Lisää tähän repositorion osoite](https://github.com/HenrikH0/Projekti_3_JS_sovellus)
 - **Projektin videoesittely:** [Lisää tähän videon osoite](https://example.com/)
+=======
+- **Julkaistu sovellus:** [Lisää tähän GitHub Pages -osoite](https://yourusername.github.io/your-repository/)
+- **GitHub-repositorio:** [Lisää tähän repositorion osoite](https://github.com/HenrikH0/Projekti_3_JS_sovellus)
+>>>>>>> 3e4cde73d87e9d51c0d8cc8acdc4810df17d3bf6
 
 ## Tietoja sovelluksesta
 
@@ -47,15 +52,17 @@ Kuvaile, mitä teknologioita käytit ja mikä niiden rooli oli projektissasi.
 - CSS – ulkoasu ja asettelu
 - JavaScript – toiminnallisuus, DOM-skriptaus ja lomakkeiden validointi
 - localStorage – tietojen tallentaminen selaimeen, jos käytit sitä
+- jQuery – tapahtumien käsittely, DOM-elementtien luonti ja muokkaus sekä käyttöliittymän päivittäminen
 
 ## Sovelluksen käyttö
 
-Kirjoita lyhyet käyttöohjeet sovellukselle.
-
-1. Avaa julkaistu sovellus yllä olevasta linkistä.
-2. Täytä lomakkeen kentät.
-3. Lisää, muokkaa, poista tai merkitse kohteita tehdyiksi.
-4. Päivitä sivu ja tarkista, säilyvätkö tiedot selaimessa, jos käytit localStoragea.
+1. Avaa julkaistu sovellus GitHub Pages -linkistä.
+2. Kirjoita uusi kotityö tekstikenttään.
+3. Lisää tehtävä painamalla Lisää-painiketta.
+4. Merkitse tehtävä tehdyksi ✔-painikkeella.
+5. Poista tehtävä 🗑-painikkeella.
+6. Käytä suodattimia nähdäksesi kaikki, aktiiviset tai valmiit tehtävät.
+7. Päivitä sivu ja huomaa, että tehtävät säilyvät localStoragen ansiosta.
 
 ## Sovelluksen käynnistäminen paikallisesti
 
@@ -69,44 +76,28 @@ Lisää tähän vähintään yksi kuvakaappaus toimivasta sovelluksestasi.
 
 Esimerkki kuvan lisäämisestä:
 
-![Kuvakaappaus sovelluksesta](img/screenshot.png)
+![Kuvakaappaus sovelluksesta](img/sovellus.png)
 
 ## Tunnetut virheet / puutteet
 
-Kerro, jos sovelluksessa on tunnettuja virheitä, puuttuvia toimintoja tai muita rajoituksia.
-
-Jos tunnettuja virheitä ei ole, kirjoita: **Ei tunnettuja virheitä.**
+ **Ei tunnettuja virheitä.**
 
 ## Työn jakautuminen
 
-*Täytä tämä osio vain, jos teit projektin parityönä.*
-
-Kuvaile, miten työ jakautui ja miten yhteistyö sujui.
-
-- Tekijä 1: ...
-- Tekijä 2: ...
+- Henrik Heiskanen: HTML, Kolme javascript toimintoa ja readme tiedostoa tehtiin yhdessä.
+- Jani Skogster: CSS, Kaksi javascript toimintoa ja readme tiedostoa tehtiin yhdessä.
 
 ## Oma arvio ja oppimisen reflektointi
 
 Pohdi työtäsi ja oppimisprosessiasi.
 
-- Missä onnistuin?
-- Mikä oli haastavaa?
-- Mitä parantaisin, jos aikaa olisi enemmän?
-- Mitä opin HTML:stä, CSS:stä, JavaScriptistä ja DOM-skriptauksesta?
-- Mikä jäi epäselväksi tai mistä haluaisin oppia lisää?
-- Oma arvio projektista: **xx/10 pistettä**
+Projekti onnistui hyvin ja kaikki suunnitellut ominaisuudet saatiin toteutettua. Suurin haaste oli jQueryn käyttäminen sekä localStoragen hyödyntäminen niin, että tehtävät säilyvät selaimessa myös sivun päivittämisen jälkeen.
+Oma arvio projektista: **8/10 pistettä**
 
 ## Lähteet ja kiitokset
 
-Listaa kaikki projektissa käyttämäsi lähteet, tutoriaalit, kuvat ja koodiesimerkit.
-
-Jos käytit ChatGPT:tä, GitHub Copilotia tai muuta tekoälytyökalua, mainitse se tässä ja kerro lyhyesti, miten se tuki työskentelyäsi.
-
-- [Lähteen tai tutoriaalin nimi](https://example.com/)
-- [Kuvalähde](https://example.com/)
-- Käytetty tekoälytyökalu: ...
-  - Miten työkalua käytettiin: ...
+- Käytetty tekoälytyökalu: Chatgpt
+  - Miten työkalua käytettiin: ChatGPT:tä käytettiin apuna JavaScript- ja jQuery-koodin ymmärtämisessä sekä virheiden korjaamisessa
 
   ## Lisenssi
 
