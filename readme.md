@@ -30,15 +30,14 @@ Esimerkki kuvan lisäämisestä:
 
 ## Verkkolinkit
 
-- **Julkaistu sovellus:** [Lisää tähän GitHub Pages -osoite](https://yourusername.github.io/your-repository/)
-- **GitHub-repositorio:** [Lisää tähän repositorion osoite](https://github.com/yourusername/your-repository)
+- **Julkaistu sovellus:** [Lisää tähän GitHub Pages -osoite](https://henrikh0.github.io/Projekti_3_JS_sovellus/)
+- **GitHub-repositorio:** [Lisää tähän repositorion osoite](https://github.com/HenrikH0/Projekti_3_JS_sovellus)
 - **Projektin videoesittely:** [Lisää tähän videon osoite](https://example.com/)
 
 ## Tietoja sovelluksesta
 
-**[Projektin nimi]** on verkkosovellus, joka ...
+Kotityö TODO sovellus on verkkosovellus, jonka avulla käyttäjä voi hallita omia kotitöitään helposti. Käyttäjä voi lisätä uusia tehtäviä, merkitä ne tehdyiksi, poistaa niitä sekä suodattaa näkymää aktiivisten ja valmiiden tehtävien välillä. Tehtävät tallennetaan selaimen localStorageen, joten ne säilyvät myös sivun päivittämisen jälkeen. Projektissa käytettiin jQueryä, jonka avulla toteutettiin käyttöliittymän tapahtumien käsittelyä sekä HTML-elementtien muokkaamista JavaScriptillä. 
 
-Kuvaile lyhyesti sovelluksen tarkoitus ja tärkeimmät toiminnot.
 
 ## Teknologiat
 
