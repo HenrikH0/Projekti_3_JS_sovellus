@@ -1,11 +1,41 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>TODO-lista</title>
+    <link rel="stylesheet" href="CSS/style.css">
+        <!-- jQuery-kirjasto -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Oma JavaScript -->
+    <script src="JS/script.js" defer></script>
+
 </head>
 <body>
 
+    <div class="container">
+
+        <h1>Kotityölista</h1>
+
+        <form id="todoForm">
+            <input type="text" id="taskInput" placeholder="Lisää uusi tehtävä...">
+            <button type="submit">Lisää</button>
+        </form>
+
+        <p id="error"></p>
+
+        <div class="filters">
+            <button id="showAll">Kaikki</button>
+            <button id="showActive">Aktiiviset</button>
+            <button id="showDone">Valmiit</button>
+        </div>
+
+        <p>Aktiivisia tehtäviä: <span id="counter">0</span></p>
+
+        <ul id="todoList"></ul>
+
+    </div>
 </body>
 </html>
